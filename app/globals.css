@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-fraunces: "Sora", "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --background: 210 29% 96%;
+  --foreground: 219 41% 13%;
+  --card: 210 33% 99%;
+  --card-foreground: 219 41% 13%;
+  --primary: 190 90% 36%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 214 35% 91%;
+  --secondary-foreground: 219 41% 13%;
+  --muted: 210 26% 90%;
+  --muted-foreground: 218 20% 38%;
+  --accent: 31 86% 90%;
+  --accent-foreground: 24 67% 26%;
+  --destructive: 0 72% 52%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 218 22% 81%;
+  --input: 218 22% 81%;
+  --ring: 190 90% 36%;
+  --radius: 0.75rem;
+}
+
+body {
+  background:
+    radial-gradient(circle at 2% 0%, rgba(14, 165, 233, 0.16), transparent 38%),
+    radial-gradient(circle at 100% 6%, rgba(245, 158, 11, 0.13), transparent 34%),
+    linear-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    hsl(var(--background));
+  background-size:
+    auto,
+    auto,
+    42px 42px,
+    42px 42px,
+    auto;
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}

@@ -1,3 +1,5 @@
+> This project was an experiment and is now frozen in time.
+
 # Turso NL CRUD Explorer
 
 Natural-language CRUD interface for Turso built with Next.js, Tailwind, and shadcn-style components.
